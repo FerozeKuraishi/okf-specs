@@ -29,3 +29,7 @@ These are draft templates with illustrative content. Sample approval states,
 completed work, test results, and handoff records are examples, not evidence of
 work performed. Review the examples, links, metadata, and diagrams before using
 them to guide implementation.
+
+## License
+
+Released under the [MIT License](LICENSE).
